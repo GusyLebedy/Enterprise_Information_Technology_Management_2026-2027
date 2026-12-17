@@ -15,9 +15,9 @@
 
 | Работа | Содержание |
 |---|---|
-| [ПР1](ПР1/ПР1.md) | Бизнес, диагноз ИТ |
-| [Реакции 47 и 83](ПР1/truly_reaction.md) | Дефицит ресурсов, уход клиента |
-| [ПР2](ПР2/ПР2.md) | Пять гипотез |
-| [ПР3](ПР3/ПР3.md) | Процессы, лебеди 4 и 6 |
-| [ПР4](ПР4/ПР4.md) | Метрики, модель, бюджет, стоп-критерии |
-| [ПР5](ПР5/ПР5.md) | Портфель, пересечения, пилоты и реестр |
+| [ПР1]((https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/%D0%9F%D0%A01/%D0%9F%D0%A01.md)) | Бизнес, диагноз ИТ |
+| [Реакции на лебедей 47 и 83](https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/%D0%9F%D0%A01/%D0%9F%D0%A01.md)/truly_reaction.md) | Дефицит ресурсов, уход клиента |
+| [ПР2 + Лебеди] (https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/%D0%9F%D0%A02/%D0%9F%D0%A02.md) | Пять гипотез |
+| [ПР3 + Лебеди] (https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/%D0%9F%D0%A03/%D0%9F%D0%A03.md) | Процессы, лебеди 4 и 6 |
+| [ПР4 + Лебеди] (https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/%D0%9F%D0%A04/%D0%9F%D0%A04.md) | Метрики, модель, бюджет, стоп-критерии |
+| [ПР5] (https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/%D0%9F%D0%A05/%D0%9F%D0%A05.md) | Портфель, пересечения, пилоты и реестр |
