@@ -7,9 +7,9 @@
 **ИСУ:** 336516
 ## Итоговые материалы
 
-- [Стратегия (PDF)](Strategy.pdf)
-- [Презентация (PPTX)](Defense.pptx)
-- [Паспорт проекта](passport.md)
+- [Стратегия (PDF)](https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/Strategy.pdf)
+- [Презентация (PDF)](https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/Presentation.pdf)
+- [Паспорт проекта](https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/passport.md)
 
 ## Практические работы
 
