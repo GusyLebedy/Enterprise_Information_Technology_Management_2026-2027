@@ -10,6 +10,7 @@
 - [Стратегия (PDF)](https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/Strategy.pdf)
 - [Презентация (PDF)](https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/Presentation.pdf)
 - [Паспорт проекта](https://github.com/GusyLebedy/Enterprise_Information_Technology_Management_2026-2027/blob/main/passport.md)
+- [Запись защиты в облаке](https://drive.google.com/drive/folders/1gCentYeJdH4QqnTgjtIXmlzE1qXqTrMg?usp=sharing)
 
 ## Практические работы
 
